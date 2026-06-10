@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a bug with user story, source, and current behavior
+title: "[Bug]: "
+labels: ["bug"]
+assignees: []
+body:
+  - type: textarea
+    id: user-story
+    attributes:
+      label: User Story
+      description: Describe the expected behavior as a user story.
+      placeholder: "As a [type of user], I want [goal] so that [reason]."
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current Behavior
+      description: What actually happens right now?
+      placeholder: Describe what currently happens instead of the expected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / Where This Came From
+      description: Link to the conversation, Slack thread, user report, or context where this was discovered.
+      placeholder: |
+        - Slack thread: https://...
+        - User report from: ...
+        - Discovered while working on: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: How can someone reproduce this?
+      placeholder: |
+        1. Go to...
+        2. Click on...
+        3. See error...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Screenshots, logs, or any other relevant info.
+    validations:
+      required: false

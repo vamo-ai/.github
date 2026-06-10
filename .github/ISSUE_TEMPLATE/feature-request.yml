@@ -1,0 +1,51 @@
+name: Feature Request
+description: Request a new feature with user story and source
+title: "[Feature]: "
+labels: ["enhancement"]
+assignees: []
+body:
+  - type: textarea
+    id: user-story
+    attributes:
+      label: User Story
+      description: Describe what you need as a user story.
+      placeholder: "As a [type of user], I want [goal] so that [reason]."
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current Behavior
+      description: What happens today without this feature?
+      placeholder: Describe the current state or workaround.
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / Where This Came From
+      description: Link to the conversation, Slack thread, user request, or context where this need was identified.
+      placeholder: |
+        - Slack thread: https://...
+        - User request from: ...
+        - Discovered while working on: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: How should this work?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Screenshots, mockups, or any other relevant info.
+    validations:
+      required: false
